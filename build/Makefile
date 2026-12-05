@@ -370,6 +370,30 @@ src/Entities.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/watchman_core.dir/build.make CMakeFiles/watchman_core.dir/src/Entities.cpp.s
 .PHONY : src/Entities.cpp.s
 
+src/Fonts.o: src/Fonts.cpp.o
+.PHONY : src/Fonts.o
+
+# target to build an object file
+src/Fonts.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/watchman_core.dir/build.make CMakeFiles/watchman_core.dir/src/Fonts.cpp.o
+.PHONY : src/Fonts.cpp.o
+
+src/Fonts.i: src/Fonts.cpp.i
+.PHONY : src/Fonts.i
+
+# target to preprocess a source file
+src/Fonts.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/watchman_core.dir/build.make CMakeFiles/watchman_core.dir/src/Fonts.cpp.i
+.PHONY : src/Fonts.cpp.i
+
+src/Fonts.s: src/Fonts.cpp.s
+.PHONY : src/Fonts.s
+
+# target to generate assembly for a file
+src/Fonts.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/watchman_core.dir/build.make CMakeFiles/watchman_core.dir/src/Fonts.cpp.s
+.PHONY : src/Fonts.cpp.s
+
 src/Game.o: src/Game.cpp.o
 .PHONY : src/Game.o
 
@@ -393,6 +417,30 @@ src/Game.s: src/Game.cpp.s
 src/Game.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/watchman_core.dir/build.make CMakeFiles/watchman_core.dir/src/Game.cpp.s
 .PHONY : src/Game.cpp.s
+
+src/Journal.o: src/Journal.cpp.o
+.PHONY : src/Journal.o
+
+# target to build an object file
+src/Journal.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/watchman_core.dir/build.make CMakeFiles/watchman_core.dir/src/Journal.cpp.o
+.PHONY : src/Journal.cpp.o
+
+src/Journal.i: src/Journal.cpp.i
+.PHONY : src/Journal.i
+
+# target to preprocess a source file
+src/Journal.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/watchman_core.dir/build.make CMakeFiles/watchman_core.dir/src/Journal.cpp.i
+.PHONY : src/Journal.cpp.i
+
+src/Journal.s: src/Journal.cpp.s
+.PHONY : src/Journal.s
+
+# target to generate assembly for a file
+src/Journal.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/watchman_core.dir/build.make CMakeFiles/watchman_core.dir/src/Journal.cpp.s
+.PHONY : src/Journal.cpp.s
 
 src/Level.o: src/Level.cpp.o
 .PHONY : src/Level.o
@@ -442,6 +490,54 @@ src/LevelData.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/watchman_core.dir/build.make CMakeFiles/watchman_core.dir/src/LevelData.cpp.s
 .PHONY : src/LevelData.cpp.s
 
+src/Menu.o: src/Menu.cpp.o
+.PHONY : src/Menu.o
+
+# target to build an object file
+src/Menu.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/watchman_core.dir/build.make CMakeFiles/watchman_core.dir/src/Menu.cpp.o
+.PHONY : src/Menu.cpp.o
+
+src/Menu.i: src/Menu.cpp.i
+.PHONY : src/Menu.i
+
+# target to preprocess a source file
+src/Menu.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/watchman_core.dir/build.make CMakeFiles/watchman_core.dir/src/Menu.cpp.i
+.PHONY : src/Menu.cpp.i
+
+src/Menu.s: src/Menu.cpp.s
+.PHONY : src/Menu.s
+
+# target to generate assembly for a file
+src/Menu.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/watchman_core.dir/build.make CMakeFiles/watchman_core.dir/src/Menu.cpp.s
+.PHONY : src/Menu.cpp.s
+
+src/MenuUi.o: src/MenuUi.cpp.o
+.PHONY : src/MenuUi.o
+
+# target to build an object file
+src/MenuUi.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/watchman_core.dir/build.make CMakeFiles/watchman_core.dir/src/MenuUi.cpp.o
+.PHONY : src/MenuUi.cpp.o
+
+src/MenuUi.i: src/MenuUi.cpp.i
+.PHONY : src/MenuUi.i
+
+# target to preprocess a source file
+src/MenuUi.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/watchman_core.dir/build.make CMakeFiles/watchman_core.dir/src/MenuUi.cpp.i
+.PHONY : src/MenuUi.cpp.i
+
+src/MenuUi.s: src/MenuUi.cpp.s
+.PHONY : src/MenuUi.s
+
+# target to generate assembly for a file
+src/MenuUi.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/watchman_core.dir/build.make CMakeFiles/watchman_core.dir/src/MenuUi.cpp.s
+.PHONY : src/MenuUi.cpp.s
+
 src/Renderer.o: src/Renderer.cpp.o
 .PHONY : src/Renderer.o
 
@@ -465,6 +561,30 @@ src/Renderer.s: src/Renderer.cpp.s
 src/Renderer.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/watchman_core.dir/build.make CMakeFiles/watchman_core.dir/src/Renderer.cpp.s
 .PHONY : src/Renderer.cpp.s
+
+src/Settings.o: src/Settings.cpp.o
+.PHONY : src/Settings.o
+
+# target to build an object file
+src/Settings.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/watchman_core.dir/build.make CMakeFiles/watchman_core.dir/src/Settings.cpp.o
+.PHONY : src/Settings.cpp.o
+
+src/Settings.i: src/Settings.cpp.i
+.PHONY : src/Settings.i
+
+# target to preprocess a source file
+src/Settings.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/watchman_core.dir/build.make CMakeFiles/watchman_core.dir/src/Settings.cpp.i
+.PHONY : src/Settings.cpp.i
+
+src/Settings.s: src/Settings.cpp.s
+.PHONY : src/Settings.s
+
+# target to generate assembly for a file
+src/Settings.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/watchman_core.dir/build.make CMakeFiles/watchman_core.dir/src/Settings.cpp.s
+.PHONY : src/Settings.cpp.s
 
 src/Synth.o: src/Synth.cpp.o
 .PHONY : src/Synth.o
@@ -513,6 +633,30 @@ src/Ui.s: src/Ui.cpp.s
 src/Ui.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/watchman_core.dir/build.make CMakeFiles/watchman_core.dir/src/Ui.cpp.s
 .PHONY : src/Ui.cpp.s
+
+src/UiKit.o: src/UiKit.cpp.o
+.PHONY : src/UiKit.o
+
+# target to build an object file
+src/UiKit.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/watchman_core.dir/build.make CMakeFiles/watchman_core.dir/src/UiKit.cpp.o
+.PHONY : src/UiKit.cpp.o
+
+src/UiKit.i: src/UiKit.cpp.i
+.PHONY : src/UiKit.i
+
+# target to preprocess a source file
+src/UiKit.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/watchman_core.dir/build.make CMakeFiles/watchman_core.dir/src/UiKit.cpp.i
+.PHONY : src/UiKit.cpp.i
+
+src/UiKit.s: src/UiKit.cpp.s
+.PHONY : src/UiKit.s
+
+# target to generate assembly for a file
+src/UiKit.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/watchman_core.dir/build.make CMakeFiles/watchman_core.dir/src/UiKit.cpp.s
+.PHONY : src/UiKit.cpp.s
 
 src/main.o: src/main.cpp.o
 .PHONY : src/main.o
@@ -623,24 +767,42 @@ help:
 	@echo "... src/Entities.o"
 	@echo "... src/Entities.i"
 	@echo "... src/Entities.s"
+	@echo "... src/Fonts.o"
+	@echo "... src/Fonts.i"
+	@echo "... src/Fonts.s"
 	@echo "... src/Game.o"
 	@echo "... src/Game.i"
 	@echo "... src/Game.s"
+	@echo "... src/Journal.o"
+	@echo "... src/Journal.i"
+	@echo "... src/Journal.s"
 	@echo "... src/Level.o"
 	@echo "... src/Level.i"
 	@echo "... src/Level.s"
 	@echo "... src/LevelData.o"
 	@echo "... src/LevelData.i"
 	@echo "... src/LevelData.s"
+	@echo "... src/Menu.o"
+	@echo "... src/Menu.i"
+	@echo "... src/Menu.s"
+	@echo "... src/MenuUi.o"
+	@echo "... src/MenuUi.i"
+	@echo "... src/MenuUi.s"
 	@echo "... src/Renderer.o"
 	@echo "... src/Renderer.i"
 	@echo "... src/Renderer.s"
+	@echo "... src/Settings.o"
+	@echo "... src/Settings.i"
+	@echo "... src/Settings.s"
 	@echo "... src/Synth.o"
 	@echo "... src/Synth.i"
 	@echo "... src/Synth.s"
 	@echo "... src/Ui.o"
 	@echo "... src/Ui.i"
 	@echo "... src/Ui.s"
+	@echo "... src/UiKit.o"
+	@echo "... src/UiKit.i"
+	@echo "... src/UiKit.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"

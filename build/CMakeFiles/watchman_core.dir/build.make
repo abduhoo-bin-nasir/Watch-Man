@@ -268,6 +268,90 @@ CMakeFiles/watchman_core.dir/src/Ui.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/watchman_core.dir/src/Ui.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/abduhoo/University/Projects/Watch-Man/src/Ui.cpp -o CMakeFiles/watchman_core.dir/src/Ui.cpp.s
 
+CMakeFiles/watchman_core.dir/src/MenuUi.cpp.o: CMakeFiles/watchman_core.dir/flags.make
+CMakeFiles/watchman_core.dir/src/MenuUi.cpp.o: /home/abduhoo/University/Projects/Watch-Man/src/MenuUi.cpp
+CMakeFiles/watchman_core.dir/src/MenuUi.cpp.o: CMakeFiles/watchman_core.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/abduhoo/University/Projects/Watch-Man/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/watchman_core.dir/src/MenuUi.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/watchman_core.dir/src/MenuUi.cpp.o -MF CMakeFiles/watchman_core.dir/src/MenuUi.cpp.o.d -o CMakeFiles/watchman_core.dir/src/MenuUi.cpp.o -c /home/abduhoo/University/Projects/Watch-Man/src/MenuUi.cpp
+
+CMakeFiles/watchman_core.dir/src/MenuUi.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/watchman_core.dir/src/MenuUi.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/abduhoo/University/Projects/Watch-Man/src/MenuUi.cpp > CMakeFiles/watchman_core.dir/src/MenuUi.cpp.i
+
+CMakeFiles/watchman_core.dir/src/MenuUi.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/watchman_core.dir/src/MenuUi.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/abduhoo/University/Projects/Watch-Man/src/MenuUi.cpp -o CMakeFiles/watchman_core.dir/src/MenuUi.cpp.s
+
+CMakeFiles/watchman_core.dir/src/Journal.cpp.o: CMakeFiles/watchman_core.dir/flags.make
+CMakeFiles/watchman_core.dir/src/Journal.cpp.o: /home/abduhoo/University/Projects/Watch-Man/src/Journal.cpp
+CMakeFiles/watchman_core.dir/src/Journal.cpp.o: CMakeFiles/watchman_core.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/abduhoo/University/Projects/Watch-Man/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/watchman_core.dir/src/Journal.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/watchman_core.dir/src/Journal.cpp.o -MF CMakeFiles/watchman_core.dir/src/Journal.cpp.o.d -o CMakeFiles/watchman_core.dir/src/Journal.cpp.o -c /home/abduhoo/University/Projects/Watch-Man/src/Journal.cpp
+
+CMakeFiles/watchman_core.dir/src/Journal.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/watchman_core.dir/src/Journal.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/abduhoo/University/Projects/Watch-Man/src/Journal.cpp > CMakeFiles/watchman_core.dir/src/Journal.cpp.i
+
+CMakeFiles/watchman_core.dir/src/Journal.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/watchman_core.dir/src/Journal.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/abduhoo/University/Projects/Watch-Man/src/Journal.cpp -o CMakeFiles/watchman_core.dir/src/Journal.cpp.s
+
+CMakeFiles/watchman_core.dir/src/UiKit.cpp.o: CMakeFiles/watchman_core.dir/flags.make
+CMakeFiles/watchman_core.dir/src/UiKit.cpp.o: /home/abduhoo/University/Projects/Watch-Man/src/UiKit.cpp
+CMakeFiles/watchman_core.dir/src/UiKit.cpp.o: CMakeFiles/watchman_core.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/abduhoo/University/Projects/Watch-Man/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/watchman_core.dir/src/UiKit.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/watchman_core.dir/src/UiKit.cpp.o -MF CMakeFiles/watchman_core.dir/src/UiKit.cpp.o.d -o CMakeFiles/watchman_core.dir/src/UiKit.cpp.o -c /home/abduhoo/University/Projects/Watch-Man/src/UiKit.cpp
+
+CMakeFiles/watchman_core.dir/src/UiKit.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/watchman_core.dir/src/UiKit.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/abduhoo/University/Projects/Watch-Man/src/UiKit.cpp > CMakeFiles/watchman_core.dir/src/UiKit.cpp.i
+
+CMakeFiles/watchman_core.dir/src/UiKit.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/watchman_core.dir/src/UiKit.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/abduhoo/University/Projects/Watch-Man/src/UiKit.cpp -o CMakeFiles/watchman_core.dir/src/UiKit.cpp.s
+
+CMakeFiles/watchman_core.dir/src/Fonts.cpp.o: CMakeFiles/watchman_core.dir/flags.make
+CMakeFiles/watchman_core.dir/src/Fonts.cpp.o: /home/abduhoo/University/Projects/Watch-Man/src/Fonts.cpp
+CMakeFiles/watchman_core.dir/src/Fonts.cpp.o: CMakeFiles/watchman_core.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/abduhoo/University/Projects/Watch-Man/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/watchman_core.dir/src/Fonts.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/watchman_core.dir/src/Fonts.cpp.o -MF CMakeFiles/watchman_core.dir/src/Fonts.cpp.o.d -o CMakeFiles/watchman_core.dir/src/Fonts.cpp.o -c /home/abduhoo/University/Projects/Watch-Man/src/Fonts.cpp
+
+CMakeFiles/watchman_core.dir/src/Fonts.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/watchman_core.dir/src/Fonts.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/abduhoo/University/Projects/Watch-Man/src/Fonts.cpp > CMakeFiles/watchman_core.dir/src/Fonts.cpp.i
+
+CMakeFiles/watchman_core.dir/src/Fonts.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/watchman_core.dir/src/Fonts.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/abduhoo/University/Projects/Watch-Man/src/Fonts.cpp -o CMakeFiles/watchman_core.dir/src/Fonts.cpp.s
+
+CMakeFiles/watchman_core.dir/src/Settings.cpp.o: CMakeFiles/watchman_core.dir/flags.make
+CMakeFiles/watchman_core.dir/src/Settings.cpp.o: /home/abduhoo/University/Projects/Watch-Man/src/Settings.cpp
+CMakeFiles/watchman_core.dir/src/Settings.cpp.o: CMakeFiles/watchman_core.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/abduhoo/University/Projects/Watch-Man/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/watchman_core.dir/src/Settings.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/watchman_core.dir/src/Settings.cpp.o -MF CMakeFiles/watchman_core.dir/src/Settings.cpp.o.d -o CMakeFiles/watchman_core.dir/src/Settings.cpp.o -c /home/abduhoo/University/Projects/Watch-Man/src/Settings.cpp
+
+CMakeFiles/watchman_core.dir/src/Settings.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/watchman_core.dir/src/Settings.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/abduhoo/University/Projects/Watch-Man/src/Settings.cpp > CMakeFiles/watchman_core.dir/src/Settings.cpp.i
+
+CMakeFiles/watchman_core.dir/src/Settings.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/watchman_core.dir/src/Settings.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/abduhoo/University/Projects/Watch-Man/src/Settings.cpp -o CMakeFiles/watchman_core.dir/src/Settings.cpp.s
+
+CMakeFiles/watchman_core.dir/src/Menu.cpp.o: CMakeFiles/watchman_core.dir/flags.make
+CMakeFiles/watchman_core.dir/src/Menu.cpp.o: /home/abduhoo/University/Projects/Watch-Man/src/Menu.cpp
+CMakeFiles/watchman_core.dir/src/Menu.cpp.o: CMakeFiles/watchman_core.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/abduhoo/University/Projects/Watch-Man/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/watchman_core.dir/src/Menu.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/watchman_core.dir/src/Menu.cpp.o -MF CMakeFiles/watchman_core.dir/src/Menu.cpp.o.d -o CMakeFiles/watchman_core.dir/src/Menu.cpp.o -c /home/abduhoo/University/Projects/Watch-Man/src/Menu.cpp
+
+CMakeFiles/watchman_core.dir/src/Menu.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/watchman_core.dir/src/Menu.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/abduhoo/University/Projects/Watch-Man/src/Menu.cpp > CMakeFiles/watchman_core.dir/src/Menu.cpp.i
+
+CMakeFiles/watchman_core.dir/src/Menu.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/watchman_core.dir/src/Menu.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/abduhoo/University/Projects/Watch-Man/src/Menu.cpp -o CMakeFiles/watchman_core.dir/src/Menu.cpp.s
+
 # Object files for target watchman_core
 watchman_core_OBJECTS = \
 "CMakeFiles/watchman_core.dir/src/Game.cpp.o" \
@@ -283,7 +367,13 @@ watchman_core_OBJECTS = \
 "CMakeFiles/watchman_core.dir/src/Synth.cpp.o" \
 "CMakeFiles/watchman_core.dir/src/AudioFiles.cpp.o" \
 "CMakeFiles/watchman_core.dir/src/Renderer.cpp.o" \
-"CMakeFiles/watchman_core.dir/src/Ui.cpp.o"
+"CMakeFiles/watchman_core.dir/src/Ui.cpp.o" \
+"CMakeFiles/watchman_core.dir/src/MenuUi.cpp.o" \
+"CMakeFiles/watchman_core.dir/src/Journal.cpp.o" \
+"CMakeFiles/watchman_core.dir/src/UiKit.cpp.o" \
+"CMakeFiles/watchman_core.dir/src/Fonts.cpp.o" \
+"CMakeFiles/watchman_core.dir/src/Settings.cpp.o" \
+"CMakeFiles/watchman_core.dir/src/Menu.cpp.o"
 
 # External object files for target watchman_core
 watchman_core_EXTERNAL_OBJECTS =
@@ -302,9 +392,15 @@ libwatchman_core.a: CMakeFiles/watchman_core.dir/src/Synth.cpp.o
 libwatchman_core.a: CMakeFiles/watchman_core.dir/src/AudioFiles.cpp.o
 libwatchman_core.a: CMakeFiles/watchman_core.dir/src/Renderer.cpp.o
 libwatchman_core.a: CMakeFiles/watchman_core.dir/src/Ui.cpp.o
+libwatchman_core.a: CMakeFiles/watchman_core.dir/src/MenuUi.cpp.o
+libwatchman_core.a: CMakeFiles/watchman_core.dir/src/Journal.cpp.o
+libwatchman_core.a: CMakeFiles/watchman_core.dir/src/UiKit.cpp.o
+libwatchman_core.a: CMakeFiles/watchman_core.dir/src/Fonts.cpp.o
+libwatchman_core.a: CMakeFiles/watchman_core.dir/src/Settings.cpp.o
+libwatchman_core.a: CMakeFiles/watchman_core.dir/src/Menu.cpp.o
 libwatchman_core.a: CMakeFiles/watchman_core.dir/build.make
 libwatchman_core.a: CMakeFiles/watchman_core.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/abduhoo/University/Projects/Watch-Man/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Linking CXX static library libwatchman_core.a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/abduhoo/University/Projects/Watch-Man/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Linking CXX static library libwatchman_core.a"
 	$(CMAKE_COMMAND) -P CMakeFiles/watchman_core.dir/cmake_clean_target.cmake
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/watchman_core.dir/link.txt --verbose=$(VERBOSE)
 

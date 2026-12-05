@@ -34,7 +34,8 @@ set(GAME_SOURCES
   src/ClueBook.cpp
   src/Audio.cpp        src/AudioData.cpp    src/Synth.cpp    src/AudioFiles.cpp
   src/Renderer.cpp
-  src/Ui.cpp)
+  src/Ui.cpp           src/MenuUi.cpp       src/Journal.cpp      src/UiKit.cpp
+  src/Fonts.cpp        src/Settings.cpp     src/Menu.cpp)
 
 add_library(watchman_core STATIC ${GAME_SOURCES})
 target_include_directories(watchman_core PUBLIC src)
@@ -72,6 +73,7 @@ endif()
 #   logic_test      your original whole-case test (tests/logic_test.cpp)
 #   cast_test       every person is placed once on an open cell or behind a real door; every clue id in dialogue exists
 #   peep_test       the peephole on every kind of door, looking around, stepping back, random-input fuzz
+#   menu_test       title / pause / settings / confirm logic, settings.ini round trip, restart, random-input fuzz of the menus
 #   roof_walk_test  stairs to the roof and back, random-input fuzz on the roof, the lift skips the roof
 #   mirror_test, sprite_test, facing_test, cast_view_test, flat_test, roof_test   write pictures to look at
 option(BUILD_TESTS "Build the headless tests" ON)
@@ -83,7 +85,7 @@ if(BUILD_TESTS)
   set(TEST_NAMES logic_test cast_test mirror_test sprite_test facing_test cast_view_test flat_test roof_test)
   # these two reach into private members (#define private public), which MSVC cannot link; GCC / MinGW / Clang can
   if(NOT MSVC)
-    list(APPEND TEST_NAMES peep_test roof_walk_test)
+    list(APPEND TEST_NAMES peep_test roof_walk_test menu_test)
   endif()
 
   foreach(t ${TEST_NAMES})

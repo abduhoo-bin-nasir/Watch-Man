@@ -18,7 +18,7 @@
 #include <thread>
 #include <vector>
 
-enum AudioMode { AM_WALK, AM_KNOCK, AM_TALK, AM_JOURNAL, AM_END, AM_FADE, AM_RIDE, AM_PEEP };   // same order as Game's Mode
+enum AudioMode { AM_WALK, AM_KNOCK, AM_TALK, AM_JOURNAL, AM_END, AM_FADE, AM_RIDE, AM_PEEP, AM_TITLE, AM_PAUSE };   // same order as Game's Mode
 
 // ---------------------------------------------------------------------------------------------------------------- mixer
 class Mixer {
@@ -75,6 +75,7 @@ public:
     void closeDevice();
     void update(const AudioScene& s);                         // once per frame
     void toggleMute();
+    void setVolume(float v) { volume = v; mixer.setMaster(mute ? 0.0f : 0.9f * volume); }   // the Settings slider, 0..1
     bool muted() const { return mute; }
     Mixer mixer;
 
@@ -103,6 +104,7 @@ private:
     std::atomic<bool> built{false};
     std::thread builder;
     bool useFiles = true;
+    float volume = 1.0f;
     bool voicesStarted = false, worldLearned = false, mute = false, firstFrame = true;
     uint32_t seed = 2463534242u;
     struct Voices { int rainWin = -1, rainOpen = -1, wind = -1, musicHall = -1, musicRoof = -1, buzz = -1, purr = -1, lift = -1; } vo;

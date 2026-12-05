@@ -13,11 +13,13 @@
 #include "Dialogue.h"
 #include "Entities.h"
 #include "Level.h"
+#include "Menu.h"
 #include "Renderer.h"
+#include "Settings.h"
 
 class Ui;
 
-enum Mode { M_WALK, M_KNOCK, M_TALK, M_JOURNAL, M_END, M_FADE, M_RIDE, M_PEEP };
+enum Mode { M_WALK, M_KNOCK, M_TALK, M_JOURNAL, M_END, M_FADE, M_RIDE, M_PEEP, M_TITLE, M_PAUSE };   // same order as Audio.h's AudioMode
 
 struct LogLine { string text; Color col; };
 struct JournalState { int tab = 0, spread = 0; vector<string> seen; };   // tab: 0 case, 1 notes, 2 people, 3 board
@@ -28,6 +30,11 @@ public:
     ~Game();
     void init();                                  // build the world (needs no window - used by the tests)
     int run();                                    // open the window and play until quit
+    void initGraphics();                          // fonts and textures (needs an open window; run() calls it, so do the tests that draw)
+    void drawFrame(int w, int h);                 // draw the whole screen for the current state
+    void shutdownGraphics();
+    void newCase();                               // forget everything and start the case again
+    void applySettings();                         // push Settings to the window, the frame rate and the sound
     void update(float dt, const Input& in);       // advance the game by dt seconds
 
     string prompt() const;                        // what [E] would do right now ("" = nothing)
@@ -55,7 +62,9 @@ public:
     string toast; float toastT = 0;
     vector<LogLine> log;
     JournalState journal;
-    bool quit = false, solved = false, lookOn = false;
+    bool quit = false, solved = false, lookOn = false, started = false;   // started: the player has left the title screen
+    Settings settings;
+    Menu menu;
 
 private:
     vector<Billboard> collectBillboards();
@@ -77,6 +86,9 @@ private:
     void openJournal();
     void closeJournal();
     void journalInput(const Input& in);
+    void openPause();
+    void menuStep(const Input& in);
+    Mode pauseFrom = M_WALK;
 
     vector<Character*> owners;                    // parallel to the billboards of the last frame (who is who)
     DoorInfo knockDoor;

@@ -98,7 +98,7 @@ Audio::~Audio() { if (builder.joinable()) builder.join(); }
 void Audio::buildAsync() { if (!builder.joinable() && !ready()) builder = std::thread([this] { sounds = generateSounds(); loadFiles(); built.store(true, std::memory_order_release); }); }
 void Audio::loadFiles() { if (!useFiles) return; for (const std::string& l : loadSoundFiles(sounds, findAudioRoot())) TraceLog(LOG_INFO, "%s", l.c_str()); }
 void Audio::buildNow() { if (!ready()) { sounds = generateSounds(); built.store(true, std::memory_order_release); } }
-void Audio::toggleMute() { mute = !mute; mixer.setMaster(mute ? 0.0f : 0.9f); }
+void Audio::toggleMute() { mute = !mute; mixer.setMaster(mute ? 0.0f : 0.9f * volume); }
 
 // ================================================================================================================== world knowledge
 void Audio::startVoices() {
@@ -225,7 +225,7 @@ void Audio::update(const AudioScene& s) {
     bool outdoors = L.outdoor && L.cellAt((int)std::floor(s.px), (int)std::floor(s.py)).C >= SKY_H - 1.0f;
     bool inHut = L.outdoor && !outdoors;
     bool peeping = s.mode == AM_PEEP, journal = s.mode == AM_JOURNAL, riding = s.mode == AM_RIDE;
-    float world = journal ? 0.55f : s.mode == AM_TALK ? 0.85f : 1.0f;          // the world gets quieter while you write or talk
+    float world = journal || s.mode == AM_PAUSE ? 0.55f : s.mode == AM_TALK ? 0.85f : 1.0f;          // the world gets quieter while you write or talk
 
     if (firstFrame) {                                                          // remember how things are now, so nothing "just happened"
         prevMode = s.mode; prevTab = s.tab; prevSpread = s.spread; prevBoltT = s.boltT; prevToast = s.toastT; prevFloor = fl; prevPx = s.px; prevPy = s.py;

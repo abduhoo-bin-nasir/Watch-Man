@@ -186,5 +186,8 @@ CMakeFiles/watchman_core.dir/src/Game.cpp.o: \
  /home/abduhoo/University/Projects/Watch-Man/src/ClueBook.h \
  /home/abduhoo/University/Projects/Watch-Man/src/Dialogue.h \
  /home/abduhoo/University/Projects/Watch-Man/src/Entities.h \
+ /home/abduhoo/University/Projects/Watch-Man/src/Menu.h \
+ /home/abduhoo/University/Projects/Watch-Man/src/Settings.h \
  /home/abduhoo/University/Projects/Watch-Man/src/Renderer.h \
- /home/abduhoo/University/Projects/Watch-Man/src/Ui.h
+ /home/abduhoo/University/Projects/Watch-Man/src/Ui.h \
+ /home/abduhoo/University/Projects/Watch-Man/src/Fonts.h

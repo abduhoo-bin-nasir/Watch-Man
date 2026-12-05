@@ -7,7 +7,8 @@ Game::Game() : ui(std::make_unique<Ui>()) {}
 Game::~Game() = default;
 
 static_assert((int)M_WALK == (int)AM_WALK && (int)M_KNOCK == (int)AM_KNOCK && (int)M_TALK == (int)AM_TALK && (int)M_JOURNAL == (int)AM_JOURNAL &&
-              (int)M_END == (int)AM_END && (int)M_FADE == (int)AM_FADE && (int)M_RIDE == (int)AM_RIDE && (int)M_PEEP == (int)AM_PEEP,
+              (int)M_END == (int)AM_END && (int)M_FADE == (int)AM_FADE && (int)M_RIDE == (int)AM_RIDE && (int)M_PEEP == (int)AM_PEEP &&
+              (int)M_TITLE == (int)AM_TITLE && (int)M_PAUSE == (int)AM_PAUSE,
               "Game's Mode and Audio's AudioMode must stay in the same order");
 
 // A snapshot of what the sound manager needs to know this frame (Audio.h): where you are, who is moving, what is happening.
@@ -106,6 +107,8 @@ void Game::update(float dt, const Input& in) {
         Game& g; float dt;
         ~AudioFeed() { if (g.audio.ready()) g.audio.update(g.makeAudioScene(dt)); }
     } audioFeed{*this, dt};
+    if (mode == M_PAUSE) { menuStep(in); return; }                          // the world holds still in the pause menu
+    if (mode == M_TITLE) { player.yaw += dt * 0.045f; menuStep(in); if (mode != M_TITLE) return; }   // the title: the hallway turns slowly behind the menu
     if (mode == M_JOURNAL) { journalInput(in); return; }                   // the world holds still while you read
     if (in.journal && (mode == M_WALK || mode == M_TALK)) { openJournal(); return; }
     time += dt; clock += dt * 0.5f;
@@ -178,7 +181,7 @@ void Game::update(float dt, const Input& in) {
             break;
         case M_END:
             endT += dt;
-            if (in.esc) quit = true;
+            if (in.esc) openPause();
             else if (endT > 4.0f && (in.enter || in.interact)) {            // back to the hallway; he has been taken away
                 for (auto& c : cast) if (c->id == "scarf") { c->hidden = true; c->talking = false; }
                 talkWho = nullptr; mode = M_WALK;
@@ -186,7 +189,7 @@ void Game::update(float dt, const Input& in) {
             }
             break;
         case M_WALK:
-            if (in.esc) quit = true;
+            if (in.esc) { openPause(); break; }
             if (in.interact) interact();
             else if (in.peep) tryPeephole();
             break;
@@ -383,17 +386,63 @@ void Game::journalInput(const Input& in) {
     if (in.down) journal.spread++;                                        // the drawing code clamps this to the last spread
 }
 
+// ---------------------------------------------------------------- menus
+void Game::openPause() { pauseFrom = mode; mode = M_PAUSE; menu.open(MP_PAUSE, true); }
+
+void Game::menuStep(const Input& in) {
+    switch (menu.update(in, settings)) {
+        case MA_CHANGED: applySettings(); break;
+        case MA_SAVE: applySettings(); settings.save(); break;
+        case MA_START:
+            if (!started) { started = true; clock = 14 * 60 + 5; mode = M_WALK; }
+            else mode = pauseFrom;
+            break;
+        case MA_RESUME: mode = pauseFrom; break;
+        case MA_NEWCASE: newCase(); mode = M_WALK; break;
+        case MA_TITLE: menu.open(MP_TITLE, started); mode = M_TITLE; break;
+        case MA_QUIT: quit = true; break;
+        default: break;
+    }
+}
+
+void Game::newCase() {
+    building = Building(); book = ClueBook(); cast.clear(); props.clear(); flats.clear(); flatBills.clear(); flatKeys.clear(); owners.clear();
+    talk = Conversation(); journal = JournalState(); log.clear(); weather = Weather(); player = Player();
+    knockWho = nullptr; talkWho = nullptr; peepFlat = -1; fadeLink = 0; fadeSwapped = false; rideTarget = 0; rideSwapped = rideOpened = false; linkCooldown = liftIdle = 0;
+    time = 0; clock = 14 * 60 + 5; modeT = shake = bars = endT = fade = 0; caption.clear(); capT = 0; toast.clear(); toastT = 0;
+    solved = false; lookOn = false; started = true;
+    init();
+}
+
+void Game::applySettings() {
+    settings.clampAll();
+    audio.setVolume(settings.master);
+    if (!IsWindowReady()) return;                                             // (tests run without a window)
+    if (settings.fullscreen != (bool)IsWindowFullscreen()) {
+        if (settings.fullscreen) { int mon = GetCurrentMonitor(); SetWindowSize(GetMonitorWidth(mon), GetMonitorHeight(mon)); ToggleFullscreen(); }
+        else { ToggleFullscreen(); SetWindowSize(1100, 740); }
+    }
+    if (settings.vsync) SetWindowState(FLAG_VSYNC_HINT); else ClearWindowState(FLAG_VSYNC_HINT);
+    SetTargetFPS(settings.fpsCap);                                            // 0 = no limit
+}
+
+void Game::initGraphics() { ui->init(); }
+void Game::shutdownGraphics() { ui->shutdown(); }
+void Game::drawFrame(int w, int h) { ui->draw(*this, w, h); }
+
 // ---------------------------------------------------------------- window + main loop
 int Game::run() {
-    SetConfigFlags(FLAG_WINDOW_RESIZABLE | FLAG_VSYNC_HINT);
-    InitWindow(1100, 740, "Block 7 - pixel raycaster (raylib)");
+    settings.load();
+    SetConfigFlags(FLAG_WINDOW_RESIZABLE | (settings.vsync ? FLAG_VSYNC_HINT : 0));
+    InitWindow(1100, 740, "Watch-Man");
     SetWindowMinSize(640, 480);
     SetExitKey(KEY_NULL);                       // ESC backs out of menus instead of closing the game
-    SetTargetFPS(60);
     init();
-    ui->init();
+    initGraphics();
+    menu.open(MP_TITLE, false); mode = M_TITLE;   // the game opens on the title screen
     audio.buildAsync();                         // the sounds are made on a second thread (about 2 s); the game starts at once and fades them in
     audio.openDevice();
+    applySettings();
     while (!WindowShouldClose() && !quit) {
         Input in;
         bool walk = mode == M_WALK;
@@ -417,17 +466,18 @@ int Game::run() {
         bool hide = lookOn && walk;
         if (hide && !IsCursorHidden()) DisableCursor();
         if (!hide && IsCursorHidden()) EnableCursor();
-        if (IsCursorHidden()) { in.mouseX = GetMouseDelta().x; in.mouseY = GetMouseDelta().y; }
+        if (IsCursorHidden()) { in.mouseX = GetMouseDelta().x * settings.mouseSens; in.mouseY = GetMouseDelta().y * settings.mouseSens; }
         if (walk) { in.pitchKey = (float)(IsKeyDown(KEY_PAGE_UP) - IsKeyDown(KEY_PAGE_DOWN)); in.recenter = IsKeyPressed(KEY_HOME); in.up = in.down = in.left = in.right = false; }
         ui->pointerInput(*this, in);
         update(std::min(0.05f, GetFrameTime()), in);
 
         BeginDrawing();
-        ui->draw(*this, GetScreenWidth(), GetScreenHeight());
+        drawFrame(GetScreenWidth(), GetScreenHeight());
         EndDrawing();
     }
+    settings.save();
     audio.closeDevice();
-    ui->shutdown();
+    shutdownGraphics();
     CloseWindow();
     return 0;
 }

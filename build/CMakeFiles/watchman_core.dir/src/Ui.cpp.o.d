@@ -171,6 +171,7 @@ CMakeFiles/watchman_core.dir/src/Ui.cpp.o: \
  /usr/include/asm-generic/errno.h /usr/include/asm-generic/errno-base.h \
  /usr/include/bits/types/error_t.h /usr/include/c++/16/bits/charconv.h \
  /usr/include/c++/16/bits/basic_string.tcc \
+ /home/abduhoo/University/Projects/Watch-Man/src/Fonts.h \
  /home/abduhoo/University/Projects/Watch-Man/src/Game.h \
  /home/abduhoo/University/Projects/Watch-Man/src/Audio.h \
  /home/abduhoo/University/Projects/Watch-Man/src/Level.h \
@@ -187,4 +188,7 @@ CMakeFiles/watchman_core.dir/src/Ui.cpp.o: \
  /home/abduhoo/University/Projects/Watch-Man/src/ClueBook.h \
  /home/abduhoo/University/Projects/Watch-Man/src/Dialogue.h \
  /home/abduhoo/University/Projects/Watch-Man/src/Entities.h \
- /home/abduhoo/University/Projects/Watch-Man/src/Renderer.h
+ /home/abduhoo/University/Projects/Watch-Man/src/Menu.h \
+ /home/abduhoo/University/Projects/Watch-Man/src/Settings.h \
+ /home/abduhoo/University/Projects/Watch-Man/src/Renderer.h \
+ /home/abduhoo/University/Projects/Watch-Man/src/UiKit.h

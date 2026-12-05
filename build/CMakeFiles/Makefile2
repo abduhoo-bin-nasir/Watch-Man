@@ -94,12 +94,12 @@ clean: CMakeFiles/logic_test.dir/clean
 CMakeFiles/watchman_core.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/watchman_core.dir/build.make CMakeFiles/watchman_core.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/watchman_core.dir/build.make CMakeFiles/watchman_core.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/abduhoo/University/Projects/Watch-Man/build/CMakeFiles --progress-num=7,8,9,10,11,12,13,14,15,16,17,18,19,20,21 "Built target watchman_core"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/abduhoo/University/Projects/Watch-Man/build/CMakeFiles --progress-num=7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27 "Built target watchman_core"
 .PHONY : CMakeFiles/watchman_core.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/watchman_core.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/abduhoo/University/Projects/Watch-Man/build/CMakeFiles 15
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/abduhoo/University/Projects/Watch-Man/build/CMakeFiles 21
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/watchman_core.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/abduhoo/University/Projects/Watch-Man/build/CMakeFiles 0
 .PHONY : CMakeFiles/watchman_core.dir/rule
@@ -111,7 +111,7 @@ watchman_core: CMakeFiles/watchman_core.dir/rule
 # codegen rule for target.
 CMakeFiles/watchman_core.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/watchman_core.dir/build.make CMakeFiles/watchman_core.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/abduhoo/University/Projects/Watch-Man/build/CMakeFiles --progress-num=7,8,9,10,11,12,13,14,15,16,17,18,19,20,21 "Finished codegen for target watchman_core"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/abduhoo/University/Projects/Watch-Man/build/CMakeFiles --progress-num=7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27 "Finished codegen for target watchman_core"
 .PHONY : CMakeFiles/watchman_core.dir/codegen
 
 # clean rule for target.
@@ -131,7 +131,7 @@ CMakeFiles/Watch-Man.dir/all: CMakeFiles/watchman_core.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/Watch-Man.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/abduhoo/University/Projects/Watch-Man/build/CMakeFiles 17
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/abduhoo/University/Projects/Watch-Man/build/CMakeFiles 23
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/Watch-Man.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/abduhoo/University/Projects/Watch-Man/build/CMakeFiles 0
 .PHONY : CMakeFiles/Watch-Man.dir/rule
@@ -163,7 +163,7 @@ CMakeFiles/export_sounds.dir/all: CMakeFiles/watchman_core.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/export_sounds.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/abduhoo/University/Projects/Watch-Man/build/CMakeFiles 17
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/abduhoo/University/Projects/Watch-Man/build/CMakeFiles 23
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/export_sounds.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/abduhoo/University/Projects/Watch-Man/build/CMakeFiles 0
 .PHONY : CMakeFiles/export_sounds.dir/rule
@@ -195,7 +195,7 @@ CMakeFiles/logic_test.dir/all: CMakeFiles/watchman_core.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/logic_test.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/abduhoo/University/Projects/Watch-Man/build/CMakeFiles 17
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/abduhoo/University/Projects/Watch-Man/build/CMakeFiles 23
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/logic_test.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/abduhoo/University/Projects/Watch-Man/build/CMakeFiles 0
 .PHONY : CMakeFiles/logic_test.dir/rule

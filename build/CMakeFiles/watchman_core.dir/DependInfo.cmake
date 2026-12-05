@@ -16,12 +16,18 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/abduhoo/University/Projects/Watch-Man/src/Dialogue.cpp" "CMakeFiles/watchman_core.dir/src/Dialogue.cpp.o" "gcc" "CMakeFiles/watchman_core.dir/src/Dialogue.cpp.o.d"
   "/home/abduhoo/University/Projects/Watch-Man/src/DialogueData.cpp" "CMakeFiles/watchman_core.dir/src/DialogueData.cpp.o" "gcc" "CMakeFiles/watchman_core.dir/src/DialogueData.cpp.o.d"
   "/home/abduhoo/University/Projects/Watch-Man/src/Entities.cpp" "CMakeFiles/watchman_core.dir/src/Entities.cpp.o" "gcc" "CMakeFiles/watchman_core.dir/src/Entities.cpp.o.d"
+  "/home/abduhoo/University/Projects/Watch-Man/src/Fonts.cpp" "CMakeFiles/watchman_core.dir/src/Fonts.cpp.o" "gcc" "CMakeFiles/watchman_core.dir/src/Fonts.cpp.o.d"
   "/home/abduhoo/University/Projects/Watch-Man/src/Game.cpp" "CMakeFiles/watchman_core.dir/src/Game.cpp.o" "gcc" "CMakeFiles/watchman_core.dir/src/Game.cpp.o.d"
+  "/home/abduhoo/University/Projects/Watch-Man/src/Journal.cpp" "CMakeFiles/watchman_core.dir/src/Journal.cpp.o" "gcc" "CMakeFiles/watchman_core.dir/src/Journal.cpp.o.d"
   "/home/abduhoo/University/Projects/Watch-Man/src/Level.cpp" "CMakeFiles/watchman_core.dir/src/Level.cpp.o" "gcc" "CMakeFiles/watchman_core.dir/src/Level.cpp.o.d"
   "/home/abduhoo/University/Projects/Watch-Man/src/LevelData.cpp" "CMakeFiles/watchman_core.dir/src/LevelData.cpp.o" "gcc" "CMakeFiles/watchman_core.dir/src/LevelData.cpp.o.d"
+  "/home/abduhoo/University/Projects/Watch-Man/src/Menu.cpp" "CMakeFiles/watchman_core.dir/src/Menu.cpp.o" "gcc" "CMakeFiles/watchman_core.dir/src/Menu.cpp.o.d"
+  "/home/abduhoo/University/Projects/Watch-Man/src/MenuUi.cpp" "CMakeFiles/watchman_core.dir/src/MenuUi.cpp.o" "gcc" "CMakeFiles/watchman_core.dir/src/MenuUi.cpp.o.d"
   "/home/abduhoo/University/Projects/Watch-Man/src/Renderer.cpp" "CMakeFiles/watchman_core.dir/src/Renderer.cpp.o" "gcc" "CMakeFiles/watchman_core.dir/src/Renderer.cpp.o.d"
+  "/home/abduhoo/University/Projects/Watch-Man/src/Settings.cpp" "CMakeFiles/watchman_core.dir/src/Settings.cpp.o" "gcc" "CMakeFiles/watchman_core.dir/src/Settings.cpp.o.d"
   "/home/abduhoo/University/Projects/Watch-Man/src/Synth.cpp" "CMakeFiles/watchman_core.dir/src/Synth.cpp.o" "gcc" "CMakeFiles/watchman_core.dir/src/Synth.cpp.o.d"
   "/home/abduhoo/University/Projects/Watch-Man/src/Ui.cpp" "CMakeFiles/watchman_core.dir/src/Ui.cpp.o" "gcc" "CMakeFiles/watchman_core.dir/src/Ui.cpp.o.d"
+  "/home/abduhoo/University/Projects/Watch-Man/src/UiKit.cpp" "CMakeFiles/watchman_core.dir/src/UiKit.cpp.o" "gcc" "CMakeFiles/watchman_core.dir/src/UiKit.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

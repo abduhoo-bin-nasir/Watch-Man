@@ -85,6 +85,42 @@
 },
 {
   "directory": "/home/abduhoo/University/Projects/Watch-Man/build",
+  "command": "/usr/bin/c++  -I/home/abduhoo/University/Projects/Watch-Man/src -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -I/usr/include -o CMakeFiles/watchman_core.dir/src/MenuUi.cpp.o -c /home/abduhoo/University/Projects/Watch-Man/src/MenuUi.cpp",
+  "file": "/home/abduhoo/University/Projects/Watch-Man/src/MenuUi.cpp",
+  "output": "CMakeFiles/watchman_core.dir/src/MenuUi.cpp.o"
+},
+{
+  "directory": "/home/abduhoo/University/Projects/Watch-Man/build",
+  "command": "/usr/bin/c++  -I/home/abduhoo/University/Projects/Watch-Man/src -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -I/usr/include -o CMakeFiles/watchman_core.dir/src/Journal.cpp.o -c /home/abduhoo/University/Projects/Watch-Man/src/Journal.cpp",
+  "file": "/home/abduhoo/University/Projects/Watch-Man/src/Journal.cpp",
+  "output": "CMakeFiles/watchman_core.dir/src/Journal.cpp.o"
+},
+{
+  "directory": "/home/abduhoo/University/Projects/Watch-Man/build",
+  "command": "/usr/bin/c++  -I/home/abduhoo/University/Projects/Watch-Man/src -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -I/usr/include -o CMakeFiles/watchman_core.dir/src/UiKit.cpp.o -c /home/abduhoo/University/Projects/Watch-Man/src/UiKit.cpp",
+  "file": "/home/abduhoo/University/Projects/Watch-Man/src/UiKit.cpp",
+  "output": "CMakeFiles/watchman_core.dir/src/UiKit.cpp.o"
+},
+{
+  "directory": "/home/abduhoo/University/Projects/Watch-Man/build",
+  "command": "/usr/bin/c++  -I/home/abduhoo/University/Projects/Watch-Man/src -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -I/usr/include -o CMakeFiles/watchman_core.dir/src/Fonts.cpp.o -c /home/abduhoo/University/Projects/Watch-Man/src/Fonts.cpp",
+  "file": "/home/abduhoo/University/Projects/Watch-Man/src/Fonts.cpp",
+  "output": "CMakeFiles/watchman_core.dir/src/Fonts.cpp.o"
+},
+{
+  "directory": "/home/abduhoo/University/Projects/Watch-Man/build",
+  "command": "/usr/bin/c++  -I/home/abduhoo/University/Projects/Watch-Man/src -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -I/usr/include -o CMakeFiles/watchman_core.dir/src/Settings.cpp.o -c /home/abduhoo/University/Projects/Watch-Man/src/Settings.cpp",
+  "file": "/home/abduhoo/University/Projects/Watch-Man/src/Settings.cpp",
+  "output": "CMakeFiles/watchman_core.dir/src/Settings.cpp.o"
+},
+{
+  "directory": "/home/abduhoo/University/Projects/Watch-Man/build",
+  "command": "/usr/bin/c++  -I/home/abduhoo/University/Projects/Watch-Man/src -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -I/usr/include -o CMakeFiles/watchman_core.dir/src/Menu.cpp.o -c /home/abduhoo/University/Projects/Watch-Man/src/Menu.cpp",
+  "file": "/home/abduhoo/University/Projects/Watch-Man/src/Menu.cpp",
+  "output": "CMakeFiles/watchman_core.dir/src/Menu.cpp.o"
+},
+{
+  "directory": "/home/abduhoo/University/Projects/Watch-Man/build",
   "command": "/usr/bin/c++  -I/home/abduhoo/University/Projects/Watch-Man/src -O3 -DNDEBUG -std=gnu++17 -Wall -Wextra -I/usr/include -o CMakeFiles/Watch-Man.dir/src/main.cpp.o -c /home/abduhoo/University/Projects/Watch-Man/src/main.cpp",
   "file": "/home/abduhoo/University/Projects/Watch-Man/src/main.cpp",
   "output": "CMakeFiles/Watch-Man.dir/src/main.cpp.o"

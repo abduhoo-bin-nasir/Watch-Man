@@ -58,6 +58,8 @@ struct Input {
     bool interact = false, recenter = false, peep = false;
     bool up = false, down = false, left = false, right = false, enter = false, esc = false, journal = false;
     int num = 0, pick = -1, hover = -1, tabPick = -1;       // number key pressed, clicked menu item, hovered menu item, clicked journal tab
+    float mx = 0, my = 0, wheel = 0;                         // mouse position (window pixels) and wheel
+    bool click = false, mdown = false;                       // left button went down this frame / is held
 };
 
 inline const Color COL_ME{232, 176, 74, 255}, COL_SYS{110, 125, 135, 255};
